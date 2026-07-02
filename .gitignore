@@ -1,0 +1,14 @@
+# Visual Studio build and metadata outputs
+[Dd]ebug/
+[Rr]elease/
+ipch/
+*.sdf
+*.suo
+*.user
+*.opensdf
+*.db
+.vs/
+
+# Other temporary or system files
+.DS_Store
+Thumbs.db
